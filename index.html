@@ -24099,15 +24099,7 @@ var stats = { live: 0, scheduled: 0, completed: 0 };
 
 
 
-          // Manual game status overrides (for games without MatchCentre/Rankings entries yet)
-          var _manualStatus = {
-            'tug of war': true, 'tug of war - men/women team game': true,
-            'football - men team game': 'partial',
-            'basketball - men/women team game': 'partial'
-          };
-          Object.keys(_manualStatus).forEach(function(k) {
-            if (!doneSet[k]) doneSet[k] = _manualStatus[k];
-          });
+
 
           // Also check Live Scores for in-progress games (matches played but Rankings not yet updated)
 
@@ -24163,8 +24155,10 @@ var stats = { live: 0, scheduled: 0, completed: 0 };
           // Manual game status overrides
           var _ms2 = {
             'tug of war': 'done', 'tug of war - men/women team game': 'done',
-            'football - men team game': 'partial',
-            'basketball - men/women team game': 'partial'
+            'football - men team game': 'done',
+            'basketball - men/women team game': 'done',
+            'badminton - men single': 'done', 'badminton - men double': 'done',
+            'badminton - women single': 'done', 'badminton - women double': 'done'
           };
           Object.keys(_ms2).forEach(function(k) {
             if (!updatedGames[k]) updatedGames[k] = _ms2[k];

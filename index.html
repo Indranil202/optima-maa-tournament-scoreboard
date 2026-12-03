@@ -30800,33 +30800,7 @@ setInterval(owlDelivery, Math.random() * 45000 + 45000);
 
 
 ═ OPTIMA HOGWARTS 2026 COUNTDOWN ═══
-(function hogwartsCountdownInit() {
-  var TARGET = new Date('2026-12-04T07:00:00+05:30');
-  function pad(n) { return n < 10 ? '0' + n : '' + n; }
-  function tick() {
-    var el = document.getElementById('hogwartsReveal');
-    if (!el) return;
-    var diff = TARGET - new Date();
-    if (diff <= 0) {
-      var timer = el.querySelector('.cc-timer');
-      if (timer) timer.innerHTML = '<div class="cc-done" style="color:#DDA0DD">⚡ The Celebration Day Is Here! 🎉</div>';
-      clearInterval(hwInterval);
-      return;
-    }
-    var d = Math.floor(diff / 86400000);
-    var h = Math.floor((diff % 86400000) / 3600000);
-    var m = Math.floor((diff % 3600000) / 60000);
-    var s = Math.floor((diff % 60000) / 1000);
-    var dE = document.getElementById('hwDays'), hE = document.getElementById('hwHrs'),
-        mE = document.getElementById('hwMins'), sE = document.getElementById('hwSecs');
-    if (dE) dE.textContent = d;
-    if (hE) hE.textContent = pad(h);
-    if (mE) mE.textContent = pad(m);
-    if (sE) sE.textContent = pad(s);
-  }
-  var hwInterval = setInterval(tick, 1000);
-  tick();
-})();
+
 
 // Football countdown removed — matches in progress
 
